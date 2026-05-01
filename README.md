@@ -13,7 +13,10 @@ Welcome to my data analytics portfolio. This repository showcases projects where
 
 🔗 [View Project](https://github.com/IsraelAlamu/loan-default-risk-analysis)
 
-![Loan Default Risk Dashboard](https://github.com/IsraelAlamu/Loan-default-risk-analysis/blob/main/Screenshot%202026-04-29%20001649.png?raw=true)
+<p align="center">
+  <img src="" width="800"/>
+</p>
+
 
 ---
 
