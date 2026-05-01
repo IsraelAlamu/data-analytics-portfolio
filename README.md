@@ -23,3 +23,8 @@ Welcome to my data analytics portfolio. This repository showcases projects where
 - Identified revenue trends and customer behavior
 
 🔗 [View Project](https://github.com/IsraelAlamu/ahg_sales-analysis)
+
+<p align="center">
+  <img src="https://github.com/IsraelAlamu/ahg_sales-analysis/blob/main/AHG_Executive_Dashboard_Screenshot.png" width="800"/>
+</p>
+
