@@ -1,2 +1,23 @@
-# data-analytics-portfolio
-Data analysis projects using SQL and Power BI to generate business insights
+# 📊 Data Analytics Portfolio
+
+Welcome to my data analytics portfolio. This repository showcases projects where I analyze data, uncover insights, and support business decision-making using SQL and Power BI.
+
+---
+
+## 🚀 Projects
+
+### 1. Loan Default Risk Analysis
+- Tools: SQL, Power BI
+- Identified key factors driving loan defaults
+- Segmented high-risk customers
+
+🔗 [View Project](https://github.com/IsraelAlamu/loan-default-risk-analysis)
+
+---
+
+### 2. Adventure Hardware Group (AHG) Sales Analysis
+- Tools: SQL, Power BI
+- Analyzed sales performance across regions and channels
+- Identified revenue trends and customer behavior
+
+🔗 [View Project](https://github.com/IsraelAlamu/ahg_sales-analysis)
