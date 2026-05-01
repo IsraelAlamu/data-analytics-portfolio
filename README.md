@@ -20,6 +20,10 @@ Welcome to my data analytics portfolio. This repository showcases projects where
 
 ---
 
+
+
+
+
 ### 2. Adventure Hardware Group (AHG) Sales Analysis
 - Tools: SQL, Power BI
 - Analyzed sales performance across regions and channels
